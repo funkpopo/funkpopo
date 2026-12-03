@@ -49,15 +49,7 @@ I also fork and read through open-source projects to learn how they work.
 
 ---
 
-### Stack
-
-Languages and tools drawn from the projects above and the ones I participate in:
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=ts,js,python,rust,go,react,nodejs,electron,docker,kubernetes,linux,nginx,git&perline=10" alt="tech stack" />
-
-</div>
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=funkpopo&theme=0)](https://git-wrapped.com/profiles/funkpopo)
 
 <br />
 
